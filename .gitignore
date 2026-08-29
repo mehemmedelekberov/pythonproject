@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+temp_test_books.json
+temp_test_members.json
+.vscode/
+.idea/

@@ -1,0 +1,56 @@
+{
+  "fs": {
+    "type": "dir",
+    "owner": "root",
+    "mode": "rwxr-xr-x",
+    "children": {
+      "home": {
+        "type": "dir",
+        "owner": "root",
+        "mode": "rwxr-xr-x",
+        "children": {
+          "mm": {
+            "type": "dir",
+            "owner": "mm",
+            "mode": "rwxr-xr-x",
+            "children": {}
+          }
+        }
+      },
+      "etc": {
+        "type": "dir",
+        "owner": "root",
+        "mode": "rwxr-xr-x",
+        "children": {
+          "motd": {
+            "type": "file",
+            "owner": "root",
+            "mode": "rw-r--r--",
+            "content": "Welcome to PyOS Desktop!"
+          }
+        }
+      },
+      "tmp": {
+        "type": "dir",
+        "owner": "root",
+        "mode": "rwxr-xr-x",
+        "children": {}
+      },
+      "var": {
+        "type": "dir",
+        "owner": "root",
+        "mode": "rwxr-xr-x",
+        "children": {}
+      }
+    }
+  },
+  "users": {
+    "mm": {
+      "salt": "8dc8f805ba101bcc",
+      "hash": "5c0444359b0e6db4989d8e5dcf0661bcebe771d01c5fd2677eea7b7a971f36b5",
+      "admin": true,
+      "home": "/home/mm",
+      "created": "2026-08-07T10:40:03.242830"
+    }
+  }
+}
